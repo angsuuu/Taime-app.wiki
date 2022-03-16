@@ -1,0 +1,32 @@
+# Taime app
+
+## Funktsioonid
+* Taimede hoolduse meeldetuletus
+* Taimede hoolduse kalender
+* Taimede (info)andmebaas
+* Suhtlus teiste kasutajatega kogukondades
+
+## Kasutajarollid
+### Admin
+* Api andmebaasi loomine
+* Kasutaja andmebaasi loomine (kasutaja ja taimede info, kalender)
+> Kasutajakontode haldus ja suhtlus
+* Üldise taimede andmebaasi loomine ja integreerimine
+* Teavituste loomine ja seadistamine
+* Rakenduse kujunduse loomine
+
+### Kasutaja
+* Profiili registreerimine
+* Konto haldus
+* Taimede lisamine ja haldus
+* Taime info vaatamine
+* Otsing / filtreerimine
+* Kasutajatevaheline infovahetus
+* Tagasiside kirjutamine rakendusehaldurile
+
+
+
+
+
+
+
