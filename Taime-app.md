@@ -24,6 +24,8 @@
 * Kasutajatevaheline infovahetus
 * Tagasiside kirjutamine rakendusehaldurile
 
+![Userflow](https://github.com/angsuuu/Taime-app/blob/main/5DE42D4D-AD1D-49C1-9622-3E2E72C804B2_1_201_a.jpeg?raw=true)
+
 
 
 
